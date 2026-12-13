@@ -1,4 +1,4 @@
 {
-  "status": null,
-  "note": "Set status to \"YES\", \"MAYBE\" or \"NO\" to force the answer by hand. Put it back to null to let the watcher decide."
+  "status": "YES",
+  "note": "It launched on December 11, 2026 at 10 AM ET, free for all players."
 }
